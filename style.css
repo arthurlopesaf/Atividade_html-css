@@ -1,0 +1,83 @@
+* {
+  color: white;
+  background-color: rgb(39, 39, 39);
+}
+
+body {
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: rgb(51, 51, 51);
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 24px;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 23px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  text-decoration: underline;
+}
+
+.secao-albuns {
+  padding: 24px 32px;
+}
+
+.secao-albuns h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.carrossel-albuns {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 16px 0;
+}
+
+.card-album {
+  flex: 0 0 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-radius: 8px;
+}
+
+.card-album img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-album h3 {
+  margin: 0;
+}
+
+.sobreoartista {
+  display: flex;
+  gap: 16px;
+  padding: 24px 32px;
+}
+
+.texto-sobre {
+    font-size: 18.9px;
+}
+
+.texto-sobre h2 {
+    margin-top: 0;
+}
+
+.sobreoartista img {
+  width: 400px;
+  height: auto;
+  object-fit: cover;
+}
